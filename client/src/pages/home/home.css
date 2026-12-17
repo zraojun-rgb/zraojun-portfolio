@@ -1,0 +1,86 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f3f2eb;
+}
+
+::selection {
+  color: #123638;
+  background: #c7f46b;
+}
+
+.hero-grid::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  opacity: 0.13;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(to bottom right, black, transparent 75%);
+}
+
+.hero-orb {
+  position: absolute;
+  border: 1px solid rgba(199, 244, 107, 0.18);
+  border-radius: 9999px;
+  pointer-events: none;
+}
+
+.hero-orb-one {
+  top: -20vw;
+  right: -14vw;
+  width: 58vw;
+  height: 58vw;
+  box-shadow:
+    0 0 0 7vw rgba(199, 244, 107, 0.025),
+    0 0 0 14vw rgba(199, 244, 107, 0.018);
+}
+
+.hero-orb-two {
+  bottom: -180px;
+  left: 36%;
+  width: 320px;
+  height: 320px;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.detail-enter {
+  animation: detail-enter 360ms ease-out both;
+}
+
+@keyframes detail-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-grid::before {
+    background-size: 40px 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -20,7 +20,7 @@ npm run build:pages
 - 颜色与动效：`client/src/pages/home/home.css`
 - 头像、公司 Logo 与简历：`public/assets/`
 
-新增作品时，在 `PROJECTS` 中追加一个对象并设置 `categories`、`details` 和可选的 `link`；筛选、卡片和详情弹窗会自动更新。没有真实 Demo 或成果数据时，不要虚构链接或指标。
+新增作品时，在 `PROJECTS` 中追加一个对象并设置 `categories`、`details` 和可选的 `link`；筛选、卡片和详情弹窗会自动更新。没有真实 Demo 或成果数据时，不要虚构链接或指标。后续维护可直接复用 [UPDATE_PROMPT.md](UPDATE_PROMPT.md)。
 
 ## 部署
 
